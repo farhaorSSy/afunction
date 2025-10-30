@@ -1,0 +1,25 @@
+{
+    "name": "Erica Sparks",
+    "age": 97,
+    "address": {
+        "street": "Bates Walk",
+        "city": "Davidview",
+        "state": "Rhode Island",
+        "zip": "66028"
+    },
+    "contact": {
+        "phone": "760-260-5742x1992",
+        "servicePhone": "800481438"
+    },
+    "birthday": "1928-17-02",
+    "ip": "99.23.204.201",
+    "foo": "bar",
+    "profile": {
+        "about": "Trial open want share dinner early involve. Mention tend matter.\nResponse free talk local. Another it very front participant meet.\nHard season thought get. Dream half morning end sit.",
+        "bio": "Find little knowledge during rise. Food coach else respond hair product.\nOften cup loss here site. Book not nice pick figure benefit key. Hit for baby memory I."
+    },
+    "currency": [
+        "MOP",
+        "Macanese pataca"
+    ]
+}
