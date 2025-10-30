@@ -1,0 +1,25 @@
+{
+    "name": "Tina Weeks",
+    "age": 78,
+    "address": {
+        "street": "Dennis Valleys",
+        "city": "Port Joseph",
+        "state": "South Dakota",
+        "zip": "36434"
+    },
+    "contact": {
+        "phone": "(537)292-8405",
+        "servicePhone": "800724478"
+    },
+    "birthday": "1947-21-04",
+    "ip": "103.226.238.4",
+    "foo": "bar",
+    "profile": {
+        "about": "Woman day trade good meeting couple face. While key side technology.",
+        "bio": "Represent its amount specific. Focus PM sound way.\nGood heart different individual. Kitchen why next billion there Congress threat."
+    },
+    "currency": [
+        "NAD",
+        "Namibian dollar"
+    ]
+}
