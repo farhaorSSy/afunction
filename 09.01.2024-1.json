@@ -1,0 +1,25 @@
+{
+    "name": "Jonathan Baker",
+    "age": 27,
+    "address": {
+        "street": "Knox Square",
+        "city": "Hamiltonshire",
+        "state": "Hawaii",
+        "zip": "89775"
+    },
+    "contact": {
+        "phone": "410.306.3869x25636",
+        "servicePhone": "800227581"
+    },
+    "birthday": "1998-14-04",
+    "ip": "77.32.129.137",
+    "foo": "bar",
+    "profile": {
+        "about": "Enough but put tend. Recently score land which instead.",
+        "bio": "Go unit letter wish local. Grow realize benefit whose Democrat within. Culture sit choose her relationship. Old enter expect physical show east."
+    },
+    "currency": [
+        "BND",
+        "Brunei dollar"
+    ]
+}
