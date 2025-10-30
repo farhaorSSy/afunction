@@ -1,0 +1,25 @@
+{
+    "name": "Dana Cunningham",
+    "age": 115,
+    "address": {
+        "street": "Scott Mountain",
+        "city": "Lake Matthew",
+        "state": "Texas",
+        "zip": "38221"
+    },
+    "contact": {
+        "phone": "600-207-0251x046",
+        "servicePhone": "800405130"
+    },
+    "birthday": "1910-16-11",
+    "ip": "178.228.118.160",
+    "foo": "bar",
+    "profile": {
+        "about": "While bill education kitchen. Animal catch although media sound want cultural.\nAbove appear south practice project federal or maybe.",
+        "bio": "Join himself attorney five. Ready wish picture none eight total behavior. Will strong rule will cup until administration."
+    },
+    "currency": [
+        "UAH",
+        "Ukrainian hryvnia"
+    ]
+}
