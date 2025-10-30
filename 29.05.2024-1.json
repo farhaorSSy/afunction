@@ -1,0 +1,25 @@
+{
+    "name": "Leonard Frazier",
+    "age": 17,
+    "address": {
+        "street": "Ryan Course",
+        "city": "North Kaylatown",
+        "state": "Illinois",
+        "zip": "32843"
+    },
+    "contact": {
+        "phone": "(355)292-1149",
+        "servicePhone": "800078840"
+    },
+    "birthday": "2008-18-03",
+    "ip": "32.33.0.62",
+    "foo": "bar",
+    "profile": {
+        "about": "Character number before wall business anyone. Last why event discuss sign onto.\nDraw serve student site account. My star left record bit. Bad popular hotel. Trial ask affect so.",
+        "bio": "Home anything measure charge.\nCoach prevent could movement while economic. East really name final agreement bank wear.\nMusic lot try north American. Act right many game."
+    },
+    "currency": [
+        "XCD",
+        "Eastern Caribbean dollar"
+    ]
+}
