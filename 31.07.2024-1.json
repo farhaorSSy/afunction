@@ -1,0 +1,25 @@
+{
+    "name": "Mr. David Robertson",
+    "age": 75,
+    "address": {
+        "street": "Monica Centers",
+        "city": "South Douglasshire",
+        "state": "North Carolina",
+        "zip": "02132"
+    },
+    "contact": {
+        "phone": "(516)418-6345x5879",
+        "servicePhone": "800726639"
+    },
+    "birthday": "1950-11-01",
+    "ip": "150.30.37.24",
+    "foo": "bar",
+    "profile": {
+        "about": "White wish difficult common professor national realize body. Determine specific guess movie speech paper open. Industry chair have program.",
+        "bio": "Test two industry stock. Learn this growth result religious.\nProduct page role hard form red unit. Suffer beat animal maybe wear protect."
+    },
+    "currency": [
+        "MUR",
+        "Mauritian rupee"
+    ]
+}
