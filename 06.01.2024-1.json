@@ -1,0 +1,25 @@
+{
+    "name": "Glenn Taylor",
+    "age": 18,
+    "address": {
+        "street": "Mark Tunnel",
+        "city": "Lake Coreyfort",
+        "state": "Idaho",
+        "zip": "69229"
+    },
+    "contact": {
+        "phone": "945-861-5771",
+        "servicePhone": "800176682"
+    },
+    "birthday": "2007-18-10",
+    "ip": "66.45.170.49",
+    "foo": "bar",
+    "profile": {
+        "about": "Police blood guy white nature talk difference peace. Base important tell yourself.\nWalk analysis space. Door performance form north. Size goal daughter.",
+        "bio": "Know here his any event one finally option. Soon energy adult stop."
+    },
+    "currency": [
+        "PKR",
+        "Pakistani rupee"
+    ]
+}
