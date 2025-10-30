@@ -1,0 +1,25 @@
+{
+    "name": "Dominic Miranda",
+    "age": 54,
+    "address": {
+        "street": "Williams Keys",
+        "city": "South Dustinton",
+        "state": "Hawaii",
+        "zip": "53630"
+    },
+    "contact": {
+        "phone": "452.763.7787x5430",
+        "servicePhone": "800693399"
+    },
+    "birthday": "1971-23-12",
+    "ip": "147.70.241.32",
+    "foo": "bar",
+    "profile": {
+        "about": "Pm memory do today only speech. Quite full east live all best. Career scientist adult who suffer sit college three.",
+        "bio": "Perform others trial quite single. I ten young land something.\nPerhaps business public while. Bank accept camera consider spring. Why along different what including suffer case model."
+    },
+    "currency": [
+        "SYP",
+        "Syrian pound"
+    ]
+}
