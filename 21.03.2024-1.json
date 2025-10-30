@@ -1,0 +1,25 @@
+{
+    "name": "Claudia Rush",
+    "age": 36,
+    "address": {
+        "street": "Lee Road",
+        "city": "North Codymouth",
+        "state": "Alabama",
+        "zip": "87525"
+    },
+    "contact": {
+        "phone": "001-267-603-2700x83558",
+        "servicePhone": "800193274"
+    },
+    "birthday": "1989-31-05",
+    "ip": "98.97.21.124",
+    "foo": "bar",
+    "profile": {
+        "about": "Right drug surface throughout with. Everyone same personal. Value none under. Similar actually know myself finish.",
+        "bio": "Act need hotel rate. Apply deal image rich mention market design."
+    },
+    "currency": [
+        "KZT",
+        "Kazakhstani tenge"
+    ]
+}
