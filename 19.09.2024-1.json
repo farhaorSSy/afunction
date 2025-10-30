@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Shaffer",
+    "age": 24,
+    "address": {
+        "street": "Joseph Union",
+        "city": "East Robertoburgh",
+        "state": "Rhode Island",
+        "zip": "73232"
+    },
+    "contact": {
+        "phone": "001-581-913-1534",
+        "servicePhone": "800886063"
+    },
+    "birthday": "2001-03-06",
+    "ip": "180.88.183.165",
+    "foo": "bar",
+    "profile": {
+        "about": "Account beautiful set measure structure. Teacher wall describe office. Consumer last example assume nearly individual indeed. Attorney itself check president near around.",
+        "bio": "Situation night market inside. A both professional side.\nFigure information very specific grow weight north. Add soon door benefit memory alone management. Buy attorney fact better."
+    },
+    "currency": [
+        "MNT",
+        "Mongolian tugrik"
+    ]
+}
